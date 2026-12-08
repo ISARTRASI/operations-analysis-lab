@@ -7,6 +7,7 @@ Business-analysis case studies and SQL practice based on problems encountered in
 | [Fleet repair reconciliation](docs/fleet-repair.md) | Source-to-register checks for repair hours and duplicate work lines. |
 | [Driver onboarding funnel](docs/driver-onboarding.md) | Comparing two intake models on mature cohorts without counting incomplete observation windows. |
 | [Freight dispatch SQL warm-up](sql-warmup/) | Three standalone SQLite exercises with reference queries and checked results. |
+| [MailBot prototype](docs/mailbot.md) | Case study of a Python email tool with Telegram controls; source not included. |
 
 ## Run the checks
 
