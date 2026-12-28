@@ -1,5 +1,7 @@
 # Operations Analysis Lab
 
+[![CI](https://github.com/ISARTRASI/operations-analysis-lab/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/ISARTRASI/operations-analysis-lab/actions/workflows/tests.yml)
+
 A collection of SQLite exercises and tested data checks. Run the Python tests to verify the SQL against synthetic fixtures; no external database or credentials are required.
 
 | Case | What it shows |
@@ -22,3 +24,17 @@ Requires Python 3.10+ and SQLite (included in Python).
     python3 -m unittest -v
 
 Each SQL file can also be inspected on its own. The case-study fixtures live in [test_cases.py](test_cases.py), and the warm-up uses a [separate SQL fixture](sql-warmup/seed.sql). Everything runs in memory.
+
+## What a reviewer can reproduce
+
+- Identify incorrectly posted repair hours, missing records, duplicate work lines and closed tickets with outstanding work.
+- Recompute the onboarding conversion denominator using mature cohorts; ignore duplicate load events and incomplete observation windows.
+- Run all queries against fictional data without an external database.
+
+```mermaid
+flowchart LR
+    A[Synthetic source records] --> B[SQLite tables]
+    B --> C[SQL reconciliation / cohort logic]
+    C --> D[Expected outputs]
+    D --> E[Python assertions]
+```
